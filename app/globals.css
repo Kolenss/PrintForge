@@ -1,0 +1,19 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --color-customGray: #1E1E1E;
+    --color-customGray2: #606060;
+    --color-customBorder: #DDDDDD;
+    --color-customWhite: #FFFFFF;
+    --color-customOrange: #f9965f;
+  }
+}
+body {
+  margin: 0px;
+  padding: 0px;
+}
